@@ -1,0 +1,5 @@
+.DS_Store
+prog
+a.out
+*.o
+*.pch
