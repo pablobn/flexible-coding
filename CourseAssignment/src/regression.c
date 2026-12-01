@@ -71,7 +71,7 @@ static double rSquared(LineModel model)
 
 void runRegression(void)
 {
-    printf("\n--- Linear regression: car price from year ---\n");
+    printf("\n--- Linear regression: predicts the price of a car from its year ---\n");
     printf("Training data:\n");
     for (int i = 0; i < CAR_COUNT; i++)
     {
@@ -88,21 +88,17 @@ void runRegression(void)
     {
         int year;
 
-        if (readInt("\nYear of the car to predict: ", &year) != 1)
+        if (readInt("\nYear the car was made (for example 2017): ", &year) != 1)
         {
             printf("Please write a year, for example 2017.\n");
             continue;
         }
-
-        double predicted = predict(model, year);
-
-        if (predicted < 0)
+        if (year < 2000 || year > 2030)
         {
-            printf("The model predicts a negative price: that year is too far from the data.\n");
+            printf("Please write a year between 2000 and 2030.\n");
+            continue;
         }
-        else
-        {
-            printf("Predicted price for a %d car: %.0f EUR\n", year, predicted);
-        }
+
+        printf("Predicted price for a %d car: %.0f EUR\n", year, predict(model, year));
     } while (askAgain("Predict another one? (y/n): "));
 }
