@@ -28,5 +28,4 @@ make && ./app
 - `src/`: source files
 - `src/library/`: functions from my own libft
 
-The library is my own work and the Makefile follows the style of my previous Makefiles.
-I used AI (Claude) to help me write the regression and KNN code and adapt the Makefile.
+The library is my own work. I used AI (Claude) to help me with the rest of the code.
