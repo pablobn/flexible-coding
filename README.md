@@ -28,4 +28,4 @@ make && ./app
 - `src/`: source files
 - `src/library/`: functions from my own libft
 
-The library is my own work. I used AI (Claude) to help me with the rest of the code.
+The library is my own work. I used AI (Claude) to help me with `main.c`, `input.c`, `regression.c`, `knn.c` and the Makefile.
