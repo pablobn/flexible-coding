@@ -26,7 +26,7 @@ make && ./app
 
 - `includes/`: header files (structs and prototypes)
 - `src/`: source files
-- `src/library/`: functions from my own libft (42 school)
+- `src/library/`: functions from my own libft
 
-The library is my own work from 42 and the Makefile follows my 42 Makefiles.
+The library is my own work and the Makefile follows the style of my previous Makefiles.
 I used AI (Claude) to help me write the regression and KNN code and adapt the Makefile.
